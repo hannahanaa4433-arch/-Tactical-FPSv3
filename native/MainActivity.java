@@ -1,4 +1,4 @@
-herepackage com.example.tacticalfps;
+package com.example.tacticalfps;
 import android.os.Bundle;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebView;
